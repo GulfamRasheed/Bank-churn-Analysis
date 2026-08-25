@@ -1,0 +1,17 @@
+# Environment variables (contains secrets - never commit)
+.env
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Downloaded data files
+downloaded_churn.csv
+*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
